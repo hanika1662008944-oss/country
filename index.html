@@ -1,42 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta charset="UTF-8">
   <title>CountryPeek</title>
-
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Header -->
-  <header class="header">
-    <h1 class="logo">CountryPeek</h1>
+  <h1>🌍 CountryPeek</h1>
 
-    <nav class="nav">
-      <a href="#">Home</a>
-      <a href="#">Favourites</a>
-    </nav>
-  </header>
+  <input
+    type="text"
+    id="search"
+    placeholder="Search country..."
+  />
 
-  <!-- Main Content -->
-  <main class="home">
+  <p id="status"></p>
 
-    <!-- Search Bar -->
-    <div class="search-bar">
-      <input
-        type="text"
-        id="searchInput"
-        placeholder="Search for a country..."
-      />
-    </div>
-
-    <!-- Placeholder Text -->
-    <p id="placeholderText">
-      Start searching to explore countries.
-    </p>
-
-  </main>
+  <div id="countries" class="cards-grid"></div>
 
   <script src="script.js"></script>
 </body>
